@@ -277,7 +277,7 @@ export const ACHIEVEMENTS_LIST: AchievementItem[] = [
 // 7. CONTACT DETAILS
 export const CONTACT_INFO = {
   phone: '+91 9342518921',
-  email: 'nithishg1062k@gmail.com',
+  email: 'gnithish451@gmail.com',
   formRecipient: 'gnithish451@gmail.com',
   location: 'Chennai, India',
   github: 'https://github.com/NithishG04',
