@@ -69,7 +69,7 @@ export const EDUCATION_LIST = [
     degree: 'Bachelor of Technology',
     field: 'Information Technology',
     institution: "St. Joseph's College of Engineering, Chennai",
-    period: '2023 - Present',
+    period: '2023 - 2027',
     grade: 'CGPA: 7.58',
     icon: 'graduation' as const,
   },
@@ -243,7 +243,7 @@ export const ACHIEVEMENTS_LIST: AchievementItem[] = [
     description: 'Web development fundamentals.',
     icon: 'certificate',
     certificateUrl:
-      'https://drive.google.com/file/d/1HuzmD74FaCX4vhVvRVneCHl6pOFGr4yn/view?usp=drive_link',
+      'https://drive.google.com/file/d/1kqobWCza7P4IG90n-PgA0VLfhrnv_ftr/view?usp=sharing',
   },
   {
     id: 'python',
